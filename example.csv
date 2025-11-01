@@ -1,0 +1,31 @@
+題目,科目,難度,類型,答案,選項1,選項2,選項3,選項4
+JavaScript 是由誰創建的？,JavaScript,簡單,multiple,Brendan Eich,Brendan Eich,Guido van Rossum,James Gosling,Dennis Ritchie
+HTML 的全稱是什麼？,HTML,簡單,text,HyperText Markup Language
+CSS 用於網頁的什麼功能？,CSS,簡單,multiple,樣式設計,樣式設計,邏輯處理,資料存儲,伺服器通訊
+Python 是一種編譯型語言,Python,簡單,true-false,錯誤,正確,錯誤
+在 JavaScript 中，var、let、const 的區別是什麼？,JavaScript,中等,multiple-answer,"作用域,重複宣告,常量宣告",作用域,重複宣告,常量宣告,型別檢查
+HTML5 新增了哪些語義化標籤？,HTML,中等,multiple-answer,"<header>,<footer>,<nav>","<header>,<footer>,<nav>","<div>,<span>","<table>,<form>","<p>,<a>"
+CSS 的盒模型包含哪些部分？,CSS,中等,multiple-answer,"content,padding,border,margin",content,padding,border,margin
+什麼是閉包（Closure）？,JavaScript,困難,text,閉包是指函數可以訪問其外部作用域的變數
+async/await 是基於什麼實現的？,JavaScript,困難,multiple,Promise,Promise,Callback,Generator,Event Loop
+請說明 Python 的 GIL 是什麼？,Python,困難,text,全域解釋器鎖（Global Interpreter Lock）是 CPython 中用於同步執行緒的機制
+JavaScript 的資料型別有幾種？,JavaScript,簡單,multiple,8種,6種,7種,8種,9種
+<div> 和 <span> 的主要區別是什麼？,HTML,簡單,multiple,區塊級 vs 行內級,區塊級 vs 行內級,語義不同,樣式不同,功能不同
+CSS 中的 position 有哪些值？,CSS,中等,multiple-answer,"static,relative,absolute,fixed",static,relative,absolute,fixed
+在 HTML 中，<a> 標籤的 target 屬性用於什麼？,HTML,簡單,multiple,指定連結開啟方式,指定連結開啟方式,設定連結顏色,控制連結大小,決定是否可點擊
+JavaScript 中 == 和 === 的區別是什麼？,JavaScript,簡單,multiple,== 會進行型別轉換，=== 不會,== 會進行型別轉換，=== 不會,沒有區別,=== 速度更快,== 更嚴格
+Flexbox 布局的主軸和交叉軸如何確定？,CSS,中等,text,由 flex-direction 屬性決定主軸方向，交叉軸垂直於主軸
+HTML 文檔必須以什麼開頭？,HTML,簡單,multiple,<!DOCTYPE html>,<!DOCTYPE html>,<html>,<head>,<body>
+CSS Grid 可以創建二維布局,CSS,簡單,true-false,正確,正確,錯誤
+Python 的縮排使用空格還是 Tab？,Python,簡單,multiple,兩者都可以但不能混用,兩者都可以但不能混用,只能用空格,只能用 Tab,沒有限制
+什麼是事件冒泡（Event Bubbling）？,JavaScript,中等,text,事件從目標元素向上傳遞到父元素的過程
+localStorage 和 sessionStorage 的區別是什麼？,JavaScript,中等,multiple,資料保存時間不同,資料保存時間不同,存儲容量不同,API 不同,安全性不同
+HTML5 的 <canvas> 元素用於什麼？,HTML,中等,multiple,繪製圖形,繪製圖形,播放影片,顯示表格,創建表單
+CSS 選擇器的優先級順序是什麼？,CSS,中等,multiple,!important > 行內 > ID > 類別 > 元素,!important > 行內 > ID > 類別 > 元素,元素 > 類別 > ID > 行內,類別 > ID > 元素 > 行內,所有相同
+什麼是 AJAX？,JavaScript,中等,text,非同步 JavaScript 和 XML，用於在不重新載入頁面的情況下與伺服器通訊
+<meta> 標籤主要用於什麼？,HTML,簡單,multiple,提供網頁元資料,提供網頁元資料,定義樣式,執行腳本,創建連結
+CSS 的 z-index 屬性用於什麼？,CSS,簡單,multiple,控制元素堆疊順序,控制元素堆疊順序,設定透明度,調整大小,改變顏色
+Python 中的 list 和 tuple 的主要區別是什麼？,Python,簡單,multiple,list 可變，tuple 不可變,list 可變，tuple 不可變,list 更快,tuple 佔用更多記憶體,沒有區別
+JavaScript 的 this 關鍵字指向什麼？,JavaScript,困難,multiple,取決於函數調用方式,取決於函數調用方式,總是指向全域物件,總是指向函數本身,總是指向 undefined
+什麼是響應式網頁設計（RWD）？,HTML,中等,text,根據不同螢幕大小自動調整佈局和內容的網頁設計方法
+Python 支援多重繼承,Python,中等,true-false,正確,正確,錯誤
